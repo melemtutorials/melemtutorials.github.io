@@ -1,0 +1,6 @@
+
+const params=new URLSearchParams(location.search);
+for(const key of ['level','format']){const el=document.getElementById(key),value=params.get(key);if([...el.options].some(o=>o.value===value))el.value=value;}
+const form=document.getElementById('enquiryForm'),draft=document.getElementById('draftText'),copy=document.getElementById('copyDraft'),status=document.getElementById('copyStatus');
+form.addEventListener('submit',e=>{e.preventDefault();const fields=['level','subject','format','goals'].map(id=>document.getElementById(id).value.trim());draft.textContent='Hello MELEM Tutorials,\n\nI would like to enquire about tutoring.\nAcademic level: '+fields[0]+'\nSubject/module: '+fields[1]+'\nPreferred tutoring format: '+fields[2]+(fields[3]?'\nLearning goals: '+fields[3]:'')+'\n\nPlease let me know about availability and further details.';draft.hidden=false;copy.hidden=false;status.textContent='Your enquiry is ready. It has not been sent.'});
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(draft.textContent);status.textContent='Enquiry copied.'}catch(e){const range=document.createRange();range.selectNodeContents(draft);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);status.textContent='Enquiry selected. Use your device’s Copy command.'}});
