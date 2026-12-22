@@ -1,7 +1,40 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Academic support for primary, secondary and tertiary learners in Botswana."><meta name="theme-color" content="#123d56"><title>Home | MELEM Tutorials</title><link rel="icon" type="image/webp" href="assets/favicon.webp"><link rel="stylesheet" href="assets/styles.css"><style>body{min-height:100vh;display:flex;flex-direction:column}body>.masthead,body>.nav,body>.footer{flex-shrink:0}#main{flex:1;display:flex;flex-direction:column}#main>.hero{flex:1;display:flex;align-items:center}</style></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Academic support for primary, secondary and tertiary learners in Botswana."><meta name="theme-color" content="#123d56"><title>Home | MELEM Tutorials</title><link rel="icon" type="image/webp" href="assets/favicon.webp"><link rel="stylesheet" href="assets/styles.css"><style>body{min-height:100vh;display:flex;flex-direction:column}body>.masthead,body>.nav,body>.footer{flex-shrink:0}#main{flex:1;display:flex;flex-direction:column}#main>.hero{flex:1;display:flex;align-items:center}
+/* Homepage programme finder */
+.programme-finder{background:var(--navy);color:white;border:0;border-radius:8px;padding:clamp(22px,2.5vw,32px);box-shadow:0 12px 30px #102e4214;min-width:0}
+.programme-finder h2{font:normal clamp(27px,2.6vw,34px)/1.13 Georgia,'Times New Roman',serif;letter-spacing:-.025em;color:white;margin:0 0 21px}
+.programme-finder fieldset{margin:0;padding:0;border:0;min-width:0}
+.programme-finder legend{font-size:13px;color:#dce6ec;margin-bottom:9px;padding:0}
+.programme-finder .level-choice{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;align-items:center;margin:0;padding:12px 0;border-bottom:1px solid #ffffff36;color:#fff;font-size:14px;font-weight:600;line-height:1.35;cursor:pointer;transition:background-color .15s,color .15s}
+.programme-finder .level-choice:first-of-type{border-top:1px solid #ffffff36}
+.programme-finder .level-choice:hover{background-color:#ffffff0b}
+.programme-finder .level-choice:has(input:checked){background-color:#ffffff12;color:#f5db9e}
+.programme-finder .level-choice:focus-within{outline:2px solid #e5c67c;outline-offset:2px;border-radius:2px}
+.programme-finder .level-choice input{appearance:none;width:17px;height:17px;border:1px solid #bacbd5;border-radius:50%;margin:0;display:grid;place-content:center;background:transparent;cursor:pointer}
+.programme-finder .level-choice input::before{content:"";width:9px;height:9px;border-radius:50%;background:#e7c77d;transform:scale(0)}
+.programme-finder .level-choice input:checked{border-color:#e7c77d}
+.programme-finder .level-choice input:checked::before{transform:scale(1)}
+.programme-finder .level-choice input:focus-visible{outline:2px solid #e7c77d;outline-offset:3px}
+.programme-finder .level-meta{font-size:11px;font-weight:400;color:#d5e1e7;white-space:nowrap;text-align:right}
+.programme-finder .button{justify-content:space-between;padding:13px 16px;margin-top:22px;border-radius:4px;font-size:15px;min-height:48px}
+.programme-finder .button span:last-child{font-size:20px;line-height:1}
+.programme-finder .small{margin:13px 0 0;font-size:12px;color:#d5e1e7;line-height:1.5}
+@media(max-width:420px){.programme-finder .level-choice{grid-template-columns:18px minmax(0,1fr);gap:3px 10px;padding:10px 0}.programme-finder .level-choice input{grid-row:span 2}.programme-finder .level-meta{grid-column:2;text-align:left}.programme-finder h2{margin-bottom:17px}}
+@media(prefers-reduced-motion:reduce){.programme-finder .level-choice{transition:none}}
+</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="masthead"><div class="wrap"><a class="brand" href="index.html" aria-label="MELEM Tutorials home"><img src="assets/logo.webp" alt="MELEM Tutorials — Empowering Academic Excellence" width="1069" height="281"></a><div class="mastnote"><strong>Botswana</strong>Primary, secondary and tertiary tutoring</div></div></header>
 <div class="nav"><div class="wrap nav-inner"><button class="menu" id="menu" aria-controls="navlinks" aria-expanded="false">☰ &nbsp;Menu</button><nav class="nav-links" id="navlinks" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html">About Us</a><a href="programmes.html">Academic Programmes</a><a href="services.html">Our Services</a><a href="contact.html">Contact</a></nav><a class="button gold" href="contact.html">Make an Enquiry</a></div></div><main id="main"><section class="hero"><div class="wrap"><div class="intro"><h1>Academic support for school and university students.</h1><p>MELEM Tutorials helps learners strengthen their understanding of difficult subjects, prepare for examinations and develop effective study habits.</p><a class="button" href="programmes.html">View academic programmes <span aria-hidden="true">›</span></a></div>
-<div class="quick"><h2>Find a tutoring programme</h2><p>Choose the learner’s level of education to get started.</p><form action="contact.html" method="get" id="quickForm"><label for="quickLevel">Level of education</label><select id="quickLevel" name="level" required><option value="">Select academic level</option><option>Primary Education</option><option>Junior Secondary</option><option>Senior Secondary</option><option>Tertiary Education</option></select><button type="submit" class="button gold">Continue to enquiry <span aria-hidden="true">›</span></button></form><p class="small">Subject and session availability is confirmed on enquiry.</p></div></div></section>
-</main><footer class="footer"><div class="wrap"><div class="footer-grid"><div><a href="index.html"><img class="footer-logo" src="assets/logo.webp" alt="MELEM Tutorials" width="1069" height="281"></a></div><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="programmes.html">Academic Programmes</a><a href="services.html">Our Services</a></nav></div><div class="footer-bottom"><span>© 2026 MELEM Tutorials</span><span>Website preview</span></div></div></footer><script src="assets/main.js"></script><script>document.getElementById('quickForm').addEventListener('submit',e=>{e.preventDefault();location.href='contact.html?'+new URLSearchParams({level:document.getElementById('quickLevel').value}).toString()})</script></body></html>
+<div class="quick programme-finder">
+<h2>Find a tutoring programme</h2>
+<form action="contact.html" method="get" id="quickForm">
+<fieldset><legend>Choose your level of education</legend>
+<label class="level-choice"><input type="radio" name="level" value="Primary Education" required><span class="level-name">Primary Education</span><span class="level-meta">PSLE</span></label>
+<label class="level-choice"><input type="radio" name="level" value="Junior Secondary" ><span class="level-name">Junior Secondary</span><span class="level-meta">JCE</span></label>
+<label class="level-choice"><input type="radio" name="level" value="Senior Secondary" ><span class="level-name">Senior Secondary</span><span class="level-meta">BGCSE</span></label>
+<label class="level-choice"><input type="radio" name="level" value="Tertiary Education" ><span class="level-name">Tertiary Education</span><span class="level-meta">University &amp; college</span></label>
+</fieldset>
+<button type="submit" class="button gold"><span>Continue to enquiry</span><span aria-hidden="true">→</span></button>
+</form><p class="small">Subject and session availability is confirmed on enquiry.</p>
+</div></div></section>
+</main><footer class="footer"><div class="wrap"><div class="footer-grid"><div><a href="index.html"><img class="footer-logo" src="assets/logo.webp" alt="MELEM Tutorials" width="1069" height="281"></a></div><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="programmes.html">Academic Programmes</a><a href="services.html">Our Services</a></nav></div><div class="footer-bottom"><span>© 2026 MELEM Tutorials</span></div></div></footer><script src="assets/main.js"></script></body></html>
